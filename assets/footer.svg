@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" font-family="'Courier New',monospace">
+<rect width="900" height="110" fill="#070707"/>
+<rect x="1" y="1" width="898" height="108" fill="none" stroke="#ff1744" stroke-opacity="0.5" stroke-width="2"/>
+<polyline points="20,70 160,70 190,70 205,30 225,92 245,50 262,70 420,70 450,70 465,35 485,90 505,55 520,70 700,70 730,70 745,30 765,92 785,50 802,70 880,70" fill="none" stroke="#ff1744" stroke-width="2" stroke-dasharray="1000" stroke-dashoffset="1000"><animate attributeName="stroke-dashoffset" from="1000" to="0" dur="3s" repeatCount="indefinite"/></polyline>
+<text x="450" y="26" text-anchor="middle" font-size="16" fill="#ff5470">SESSION ACTIVE // NS LABS<animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/></text>
+</svg>
