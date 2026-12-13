@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" font-family="'Courier New',monospace">
+<rect width="900" height="490" fill="#070707"/>
+<rect x="1" y="1" width="898" height="488" fill="none" stroke="#ff1744" stroke-opacity="0.5" stroke-width="2"/>
+<text x="30" y="28" font-size="13" letter-spacing="3" fill="#ff5470">NS LABS / PERSONNEL ARCHIVE</text>
+<text x="30" y="70" font-size="42" font-weight="bold" letter-spacing="2" fill="#ff1744">SKILL MATRIX</text>
+<line x1="30" y1="84" x2="870" y2="84" stroke="#ff1744" stroke-opacity="0.3"/>
+<g transform="translate(0,44)">
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.3s" fill="freeze"/>
+<rect x="30" y="50" width="840" height="130" fill="#0e0305" stroke="#ff1744" stroke-opacity="0.3"/>
+<text x="50" y="76" font-size="13" letter-spacing="2" fill="#ff1744">LANGUAGES &amp; FRAMEWORKS</text>
+<g font-size="13" fill="#ff8a9b" text-anchor="middle">
+<rect x="50" y="90" width="63" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="81.5" y="111">React</text>
+<rect x="121" y="90" width="102" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="172" y="111">JavaScript</text>
+<rect x="231" y="90" width="63" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="262.5" y="111">HTML5</text>
+<rect x="302" y="90" width="55" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="329.5" y="111">CSS3</text>
+<rect x="365" y="90" width="71" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="400.5" y="111">Python</text>
+<rect x="444" y="90" width="79" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="483.5" y="111">Node.js</text>
+<rect x="531" y="90" width="55" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="558.5" y="111">Java</text>
+<rect x="594" y="90" width="32" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="610" y="111">C</text>
+<rect x="634" y="90" width="47" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="657.5" y="111">C++</text>
+<rect x="689" y="90" width="102" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="740" y="111">Embedded C</text>
+<rect x="50" y="130" width="110" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="105" y="151">MicroPython</text>
+<rect x="168" y="130" width="133" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="234.5" y="151">Cyber Security</text>
+</g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1s" fill="freeze"/>
+<rect x="30" y="196" width="840" height="130" fill="#0e0305" stroke="#ff1744" stroke-opacity="0.3"/>
+<text x="50" y="222" font-size="13" letter-spacing="2" fill="#ff1744">HARDWARE &amp; ENGINEERING</text>
+<g font-size="13" fill="#ff8a9b" text-anchor="middle">
+<rect x="50" y="236" width="86" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="93" y="257">Robotics</text>
+<rect x="144" y="236" width="141" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="214.5" y="257">Microcontrollers</text>
+<rect x="293" y="236" width="188" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="387" y="257">Sensors &amp; Interfacing</text>
+<rect x="489" y="236" width="102" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="540" y="257">PCB Design</text>
+<rect x="599" y="236" width="102" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="650" y="257">CAD Design</text>
+<rect x="709" y="236" width="118" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="768" y="257">Raspberry Pi</text>
+<rect x="50" y="276" width="149" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="124.5" y="297">Product Building</text>
+<rect x="207" y="276" width="79" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="246.5" y="297">Arduino</text>
+</g></g>
+<g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="1.7s" fill="freeze"/>
+<rect x="30" y="342" width="840" height="90" fill="#0e0305" stroke="#ff1744" stroke-opacity="0.3"/>
+<text x="50" y="368" font-size="13" letter-spacing="2" fill="#ff1744">CREATIVE &amp; MEDIA</text>
+<g font-size="13" fill="#ff8a9b" text-anchor="middle">
+<rect x="50" y="380" width="125" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="112.5" y="401">Video Editing</text>
+<rect x="183" y="380" width="133" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="249.5" y="401">Video Shooting</text>
+<rect x="324" y="380" width="125" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="386.5" y="401">Reel Shooting</text>
+<rect x="457" y="380" width="110" height="32" fill="#1a0408" stroke="#ff1744" stroke-opacity="0.35"/><text x="512" y="401">Photography</text>
+</g></g>
+</g>
+<rect x="2" y="86" width="896" height="3" fill="#ff1744" opacity="0.12"><animate attributeName="y" from="86" to="486" dur="5s" repeatCount="indefinite"/></rect>
+</svg>

@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./assets/header.svg" width="100%" alt="Nabeel Mohammad A. Founder of NS Labs. Secure terminal.">
   <img src="./assets/about.svg" width="100%" alt="About: founder of NS Labs, age 15, building open-source tools for society.">
+  <img src="./assets/skills.svg" width="100%" alt="Skill matrix. Languages and frameworks: React, JavaScript, HTML5, CSS3, Python, Node.js, Java, C, C++, Embedded C, MicroPython, Cyber Security. Hardware and engineering: Robotics, Microcontrollers, Sensors and Interfacing, PCB Design, CAD Design, Raspberry Pi, Product Building, Arduino. Creative and media: Video Editing, Video Shooting, Reel Shooting, Photography.">
   <img src="./assets/projects.svg" width="100%" alt="Missions: SLBS-Pipeline-Defense plus six open-source projects in the queue.">
 </p>
 
