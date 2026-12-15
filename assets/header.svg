@@ -10,7 +10,7 @@
 <rect x="1" y="1" width="898" height="258" fill="none" stroke="#ff1744" stroke-opacity="0.7" stroke-width="2"/>
 <rect x="1" y="1" width="898" height="34" fill="#160307"/>
 <circle cx="22" cy="18" r="5" fill="#ff1744"/><circle cx="40" cy="18" r="5" fill="#7a0a1c"/><circle cx="58" cy="18" r="5" fill="#3a0510"/>
-<text x="450" y="23" text-anchor="middle" fill="#ff1744" fill-opacity="0.75" font-size="13">nabs1029@soro: NS LABS & NAforge Tech // SECURE TERMINAL</text>
+<text x="450" y="23" text-anchor="middle" fill="#ff1744" fill-opacity="0.75" font-size="13">nabs1029@soro: NS LABS and NAforge Tech // SECURE TERMINAL</text>
 <text x="40" y="78" font-size="22" fill="#ff5470" clip-path="url(#c1)">$ whoami</text>
 <g clip-path="url(#c2)">
 <text x="43" y="153" font-size="54" font-weight="bold" fill="#5a0010"><animate attributeName="x" values="43;38;46;43;43" keyTimes="0;0.1;0.2;0.3;1" dur="4s" begin="3s" repeatCount="indefinite"/>NABEEL MOHAMMAD A</text>
